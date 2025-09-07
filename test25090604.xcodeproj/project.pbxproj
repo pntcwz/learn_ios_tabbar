@@ -13,6 +13,12 @@
 		A9F5D5B42E6C684000842915 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A9F5D5B22E6C684000842915 /* Main.storyboard */; };
 		A9F5D5B62E6C684100842915 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A9F5D5B52E6C684100842915 /* Assets.xcassets */; };
 		A9F5D5B92E6C684100842915 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = A9F5D5B72E6C684100842915 /* LaunchScreen.storyboard */; };
+		A9F5D5C62E6C8F3C00842915 /* BadgeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F5D5C02E6C8F3C00842915 /* BadgeViewController.swift */; };
+		A9F5D5C72E6C8F3C00842915 /* TabBarController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F5D5C12E6C8F3C00842915 /* TabBarController.swift */; };
+		A9F5D5C82E6C8F3C00842915 /* ToggleViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F5D5C22E6C8F3C00842915 /* ToggleViewController.swift */; };
+		A9F5D5C92E6C8F3C00842915 /* BadgeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F5D5C32E6C8F3C00842915 /* BadgeManager.swift */; };
+		A9F5D5CA2E6C8F3C00842915 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F5D5C42E6C8F3C00842915 /* HomeViewController.swift */; };
+		A9F5D5CB2E6C8F3C00842915 /* DetailViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9F5D5C52E6C8F3C00842915 /* DetailViewController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +30,12 @@
 		A9F5D5B52E6C684100842915 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A9F5D5B82E6C684100842915 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		A9F5D5BA2E6C684100842915 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A9F5D5C02E6C8F3C00842915 /* BadgeViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BadgeViewController.swift; sourceTree = "<group>"; };
+		A9F5D5C12E6C8F3C00842915 /* TabBarController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TabBarController.swift; sourceTree = "<group>"; };
+		A9F5D5C22E6C8F3C00842915 /* ToggleViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ToggleViewController.swift; sourceTree = "<group>"; };
+		A9F5D5C32E6C8F3C00842915 /* BadgeManager.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = BadgeManager.swift; sourceTree = "<group>"; };
+		A9F5D5C42E6C8F3C00842915 /* HomeViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		A9F5D5C52E6C8F3C00842915 /* DetailViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DetailViewController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -59,6 +71,12 @@
 				A9F5D5AC2E6C684000842915 /* AppDelegate.swift */,
 				A9F5D5AE2E6C684000842915 /* SceneDelegate.swift */,
 				A9F5D5B02E6C684000842915 /* ViewController.swift */,
+				A9F5D5C32E6C8F3C00842915 /* BadgeManager.swift */,
+				A9F5D5C02E6C8F3C00842915 /* BadgeViewController.swift */,
+				A9F5D5C52E6C8F3C00842915 /* DetailViewController.swift */,
+				A9F5D5C42E6C8F3C00842915 /* HomeViewController.swift */,
+				A9F5D5C12E6C8F3C00842915 /* TabBarController.swift */,
+				A9F5D5C22E6C8F3C00842915 /* ToggleViewController.swift */,
 				A9F5D5B22E6C684000842915 /* Main.storyboard */,
 				A9F5D5B52E6C684100842915 /* Assets.xcassets */,
 				A9F5D5B72E6C684100842915 /* LaunchScreen.storyboard */,
@@ -138,8 +156,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A9F5D5CB2E6C8F3C00842915 /* DetailViewController.swift in Sources */,
+				A9F5D5C92E6C8F3C00842915 /* BadgeManager.swift in Sources */,
+				A9F5D5C82E6C8F3C00842915 /* ToggleViewController.swift in Sources */,
 				A9F5D5B12E6C684000842915 /* ViewController.swift in Sources */,
+				A9F5D5CA2E6C8F3C00842915 /* HomeViewController.swift in Sources */,
 				A9F5D5AD2E6C684000842915 /* AppDelegate.swift in Sources */,
+				A9F5D5C62E6C8F3C00842915 /* BadgeViewController.swift in Sources */,
+				A9F5D5C72E6C8F3C00842915 /* TabBarController.swift in Sources */,
 				A9F5D5AF2E6C684000842915 /* SceneDelegate.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
